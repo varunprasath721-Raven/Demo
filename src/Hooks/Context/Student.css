@@ -1,0 +1,38 @@
+
+
+.student-detail {
+  width: 60%;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #3b0a77; /* dark purple */
+  color: white;
+  border-radius: 15px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.student-detail h1 {
+  grid-column: span 2;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.subject {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.subject li {
+  margin-bottom: 5px;
+}
+
+h3 {
+  margin-top: 0;
+}
+.student-detail h3,
+.student-detail b {
+  color: orangered;
+}
